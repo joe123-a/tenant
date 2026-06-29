@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" fill="none" aria-hidden="true">
+  <rect width="480" height="320" rx="16" fill="transparent"/>
+  <!-- ground -->
+  <ellipse cx="240" cy="268" rx="200" ry="18" fill="rgba(255,255,255,0.06)"/>
+  <!-- building back -->
+  <rect x="88" y="108" width="110" height="148" rx="6" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <rect x="104" y="128" width="22" height="18" rx="2" fill="rgba(16,185,129,0.35)"/>
+  <rect x="136" y="128" width="22" height="18" rx="2" fill="rgba(255,255,255,0.1)"/>
+  <rect x="168" y="128" width="22" height="18" rx="2" fill="rgba(255,255,255,0.1)"/>
+  <rect x="104" y="156" width="22" height="18" rx="2" fill="rgba(255,255,255,0.1)"/>
+  <rect x="136" y="156" width="22" height="18" rx="2" fill="rgba(16,185,129,0.25)"/>
+  <rect x="168" y="156" width="22" height="18" rx="2" fill="rgba(255,255,255,0.1)"/>
+  <rect x="104" y="184" width="22" height="18" rx="2" fill="rgba(255,255,255,0.1)"/>
+  <rect x="136" y="184" width="22" height="18" rx="2" fill="rgba(255,255,255,0.1)"/>
+  <rect x="168" y="184" width="22" height="18" rx="2" fill="rgba(16,185,129,0.3)"/>
+  <!-- building main -->
+  <rect x="188" y="72" width="130" height="184" rx="8" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"/>
+  <rect x="206" y="96" width="26" height="22" rx="3" fill="rgba(16,185,129,0.45)"/>
+  <rect x="240" y="96" width="26" height="22" rx="3" fill="rgba(255,255,255,0.12)"/>
+  <rect x="274" y="96" width="26" height="22" rx="3" fill="rgba(255,255,255,0.12)"/>
+  <rect x="206" y="128" width="26" height="22" rx="3" fill="rgba(255,255,255,0.12)"/>
+  <rect x="240" y="128" width="26" height="22" rx="3" fill="rgba(16,185,129,0.35)"/>
+  <rect x="274" y="128" width="26" height="22" rx="3" fill="rgba(255,255,255,0.12)"/>
+  <rect x="206" y="160" width="26" height="22" rx="3" fill="rgba(255,255,255,0.12)"/>
+  <rect x="240" y="160" width="26" height="22" rx="3" fill="rgba(255,255,255,0.12)"/>
+  <rect x="274" y="160" width="26" height="22" rx="3" fill="rgba(16,185,129,0.3)"/>
+  <rect x="228" y="206" width="44" height="50" rx="4" fill="rgba(16,185,129,0.55)"/>
+  <!-- building right -->
+  <rect x="318" y="124" width="88" height="132" rx="6" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <rect x="334" y="142" width="20" height="16" rx="2" fill="rgba(255,255,255,0.1)"/>
+  <rect x="362" y="142" width="20" height="16" rx="2" fill="rgba(16,185,129,0.3)"/>
+  <rect x="334" y="166" width="20" height="16" rx="2" fill="rgba(16,185,129,0.25)"/>
+  <rect x="362" y="166" width="20" height="16" rx="2" fill="rgba(255,255,255,0.1)"/>
+  <!-- key card -->
+  <g transform="translate(56,168) rotate(-12)">
+    <rect width="92" height="58" rx="8" fill="rgba(16,185,129,0.9)"/>
+    <circle cx="28" cy="29" r="10" fill="rgba(255,255,255,0.25)" stroke="#fff" stroke-width="2"/>
+    <rect x="40" y="26" width="34" height="6" rx="3" fill="#fff"/>
+    <rect x="62" y="22" width="6" height="14" rx="2" fill="#fff"/>
+    <text x="14" y="18" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="9" font-weight="700">RENT PAID</text>
+  </g>
+  <!-- coin stack -->
+  <g transform="translate(372,198)">
+    <ellipse cx="24" cy="42" rx="22" ry="6" fill="rgba(255,255,255,0.15)"/>
+    <ellipse cx="24" cy="36" rx="22" ry="6" fill="rgba(16,185,129,0.5)"/>
+    <ellipse cx="24" cy="30" rx="22" ry="6" fill="rgba(16,185,129,0.65)"/>
+    <text x="24" y="33" text-anchor="middle" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700">UGX</text>
+  </g>
+  <!-- tree -->
+  <circle cx="64" cy="214" r="18" fill="rgba(16,185,129,0.35)"/>
+  <rect x="60" y="214" width="8" height="24" rx="2" fill="rgba(255,255,255,0.2)"/>
+</svg>
